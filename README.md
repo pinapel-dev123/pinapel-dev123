@@ -2,7 +2,7 @@
 
 # 👨‍💻 Hi there, I'm pinapel-dev123!
 
-### 🚀 Tech Enthusiast | Linux Shell Pro | Scratch Expert
+### 🚀 Tech Enthusiast | Bash Pro | Scratch Pro
 
 I've been joined github since I was 10. I'm a fan of open-source, terminal-based workflows, and diving into the "under-the-hood" of any system I use.  
 
@@ -34,6 +34,7 @@ I've been joined github since I was 10. I'm a fan of open-source, terminal-based
 - [Reddit](https://reddit.com/users/pinapel-dev123)
 - [Github Page](https://pinapel-dev123.github.io)
 - [My World](https://pinaples.carrd.co/)
+- [Kamtape](https://kamtape.com/users/pinapeldev)
 
 ---
 
@@ -49,15 +50,6 @@ I've been joined github since I was 10. I'm a fan of open-source, terminal-based
 
 ---
 
-### 🗃️ My Repo Lists
-- [🅾️ My OSes](https://github.com/stars/pinapel-dev123/lists/o2-my-oses)
-- [🔢 Random Projects](https://github.com/stars/pinapel-dev123/lists/1234-random-projects)
-- [❗ Experiments](https://github.com/stars/pinapel-dev123/lists/exclamation-experiments)
-- [🔹 Small Projects](https://github.com/stars/pinapel-dev123/lists/small-blue-diamond-small-projects)
-- [💯 Esolangs](https://github.com/stars/pinapel-dev123/lists/100-esolangs)
-
----
-
 <img width="206" height="244" alt="17782277990888026455196263120603" src="https://github.com/user-attachments/assets/0133995d-29c8-4304-bc1c-50ff869c36c8" /> <img width="200" height="200" alt="17788925946761824446810126885622" src="https://github.com/user-attachments/assets/f65b6019-1a81-445b-9623-d800347e18ce" />
 
 
@@ -65,7 +57,7 @@ I've been joined github since I was 10. I'm a fan of open-source, terminal-based
 
 ### 🛠️ Technical Prowess
 - **Logic:** Scratch (Pro Level) 🐱
-- **Terminal:** Linux Shell / Bash (Pro Level) 🐚
+- **Terminal:** Bash (Pro Level) 🐚
 - **Specialty:** System Modding & Technical Maintenance 🔧
 
 ---
@@ -75,9 +67,9 @@ I've been joined github since I was 10. I'm a fan of open-source, terminal-based
 ---
 
 ### 🧪 My Coding Space
-- **Browser:** Chromium (Privacy focused)
-- **Environment:** Rooted Systems & BusyBox Power
-- **Vibe:** Sideloading only, no bloatware.
+- **Browser:** Firefox
+- **Environment:** Linux mint 22
+- **Vibe:** Open source apps
 
 ---
 
@@ -86,8 +78,8 @@ I've been joined github since I was 10. I'm a fan of open-source, terminal-based
 
 
 ---
-### btw if you see comment by scratchitukeren-dev in some of my script. nah its my old username!
+### btw if you see a comment by scratchitukeren-dev in some of my script. nah its my old username!
 
 ---
-## My Repos ⤵️
+## My Repositories ⤵️
 
